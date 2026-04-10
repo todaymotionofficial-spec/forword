@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* FOR:WORD Brand - Pastel lime green primary with gradient palette */
+    --background: 220 40% 98%;
+    --foreground: 220 30% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 20%;
+
+    /* Pastel lime green - brand primary */
+    --primary: 90 60% 70%;
+    --primary-foreground: 90 40% 20%;
+
+    /* Soft pink accent */
+    --secondary: 320 70% 88%;
+    --secondary-foreground: 320 40% 25%;
+
+    --muted: 220 25% 96%;
+    --muted-foreground: 220 15% 50%;
+
+    /* Pastel sky blue */
+    --accent: 200 75% 80%;
+    --accent-foreground: 200 40% 25%;
+
+    --destructive: 350 70% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 90%;
+    --input: 220 20% 90%;
+    --ring: 90 60% 70%;
+
+    --radius: 1rem;
+
+    /* Gradient palette with lime green integration */
+    --gradient-primary: linear-gradient(135deg, hsl(90 60% 75%), hsl(120 55% 80%), hsl(200 70% 85%));
+    --gradient-secondary: linear-gradient(135deg, hsl(200 75% 88%), hsl(280 70% 90%), hsl(320 70% 88%));
+    --gradient-accent: linear-gradient(180deg, hsl(60 100% 95%), hsl(90 65% 90%), hsl(200 75% 92%));
+    --gradient-card: linear-gradient(135deg, hsl(90 60% 97%), hsl(200 60% 97%));
+    --gradient-subtle: linear-gradient(180deg, hsl(220 40% 98%), hsl(90 30% 97%));
+    --shadow-soft: 0 2px 12px -2px hsl(90 50% 50% / 0.15);
+    --shadow-medium: 0 4px 20px -4px hsl(90 50% 50% / 0.25);
+    --shadow-glow: 0 0 30px hsl(90 60% 70% / 0.3);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 30% 20%;
+    --sidebar-primary: 90 60% 70%;
+    --sidebar-primary-foreground: 90 40% 20%;
+    --sidebar-accent: 220 25% 96%;
+    --sidebar-accent-foreground: 220 30% 20%;
+    --sidebar-border: 220 20% 90%;
+    --sidebar-ring: 90 60% 70%;
+  }
+
+  .dark {
+    --background: 220 35% 10%;
+    --foreground: 220 30% 95%;
+
+    --card: 220 30% 14%;
+    --card-foreground: 220 30% 95%;
+
+    --popover: 220 30% 14%;
+    --popover-foreground: 220 30% 95%;
+
+    /* Deeper lime green for dark mode */
+    --primary: 90 50% 60%;
+    --primary-foreground: 220 35% 10%;
+
+    --secondary: 320 50% 30%;
+    --secondary-foreground: 220 30% 95%;
+
+    --muted: 220 25% 18%;
+    --muted-foreground: 220 20% 65%;
+
+    /* Muted blue for dark mode */
+    --accent: 200 55% 55%;
+    --accent-foreground: 220 35% 10%;
+
+    --destructive: 350 65% 60%;
+    --destructive-foreground: 220 30% 95%;
+
+    --border: 220 25% 22%;
+    --input: 220 25% 22%;
+    --ring: 90 50% 60%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(90 50% 45%), hsl(120 45% 50%), hsl(200 50% 50%));
+    --gradient-secondary: linear-gradient(135deg, hsl(200 55% 40%), hsl(280 50% 45%), hsl(320 50% 40%));
+    --gradient-accent: linear-gradient(180deg, hsl(60 60% 30%), hsl(90 55% 35%), hsl(200 55% 35%));
+    --gradient-card: linear-gradient(135deg, hsl(90 40% 18%), hsl(200 40% 18%));
+    --gradient-subtle: linear-gradient(180deg, hsl(220 35% 10%), hsl(90 30% 12%));
+    --shadow-soft: 0 2px 12px -2px hsl(0 0% 0% / 0.4);
+    --shadow-medium: 0 4px 20px -4px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 30px hsl(90 50% 50% / 0.25);
+
+    --sidebar-background: 220 35% 12%;
+    --sidebar-foreground: 220 30% 95%;
+    --sidebar-primary: 90 50% 60%;
+    --sidebar-primary-foreground: 220 35% 10%;
+    --sidebar-accent: 220 25% 18%;
+    --sidebar-accent-foreground: 220 30% 95%;
+    --sidebar-border: 220 25% 22%;
+    --sidebar-ring: 90 50% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
